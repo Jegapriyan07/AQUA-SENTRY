@@ -1,0 +1,1197 @@
+{
+  "app": {
+    "name": "AquaSentry"
+  },
+  "common": {
+    "loading": "Loading",
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "close": "Close",
+    "noMatches": "No matches"
+  },
+  "nav": {
+    "primary": "Main navigation",
+    "regional": "Regional view",
+    "alerts": "Alerts",
+    "farms": "Farms",
+    "devices": "Devices",
+    "evaluation": "Evaluation",
+    "settings": "Settings",
+    "farmer": "My farm",
+    "report": "Send a report",
+    "admin": "Administration"
+  },
+  "roles": {
+    "farmer": "Farmer",
+    "reviewer": "Reviewer",
+    "admin": "Administrator"
+  },
+  "auth": {
+    "subtitle": "Sign in to the operations console.",
+    "demoTitle": "Choose a demo role",
+    "demoDescription": "These simulated accounts are for local development and demos.",
+    "demoContinue": "Continue as {{role}}",
+    "demoUnavailable": "Demo sign-in is unavailable. Use your account credentials instead.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "signOut": "Sign out",
+    "invalidCredentials": "The email or password is not correct.",
+    "unreachable": "The service did not respond. Check the connection and try again.",
+    "sessionExpired": "Your session ended. Sign in again to continue."
+  },
+  "shell": {
+    "skipToContent": "Skip to content",
+    "openNavigation": "Open navigation",
+    "navigationDescription": "Go to another screen.",
+    "notices": "Standing notices",
+    "userMenu": "Account menu for {{name}}"
+  },
+  "origin": {
+    "label": "Data origin",
+    "all": "Field and simulated",
+    "field": "Field only",
+    "simulated": "Simulated only",
+    "fieldShort": "Field",
+    "simulatedShort": "Simulated"
+  },
+  "live": {
+    "label": "Live connection",
+    "idle": "No live feed",
+    "connecting": "Connecting",
+    "live": "Live",
+    "reconnecting": "Reconnecting",
+    "offline": "Offline",
+    "idleHint": "Live updates are not available for this account.",
+    "connectingHint": "Opening the live connection.",
+    "liveHint": "Connected. No events received yet.",
+    "reconnectingHint": "The connection dropped. Trying again.",
+    "offlineHint": "No network or no access. Live updates are paused.",
+    "lastEvent": "Connected. Last event {{when}}."
+  },
+  "status": {
+    "ok": "Normal",
+    "watch": "Watch",
+    "alert": "Alert",
+    "noReport": "No report"
+  },
+  "banner": {
+    "provisional": "Provisional alert - not a diagnosis",
+    "provisionalDetail": "An alert is a signal for expert review. It does not identify a disease or its cause.",
+    "simulated": "SIMULATED DATA",
+    "simulatedDetail": "These records are synthetic. They are not field results."
+  },
+  "toast": {
+    "region": "Notifications"
+  },
+  "table": {
+    "filterLabel": "Filter {{table}}",
+    "filterPlaceholder": "Type to filter rows",
+    "noMatches": "No rows match",
+    "noMatchesBody": "Nothing matches \"{{filter}}\". Clear the filter to see every row.",
+    "sortable": "Not sorted. Activate to sort.",
+    "sortedAscending": "Sorted ascending",
+    "sortedDescending": "Sorted descending",
+    "rows_one": "{{count}} row",
+    "rows_other": "{{count}} rows",
+    "pagination": "Table pages",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {{page}} of {{pages}}"
+  },
+  "forbidden": {
+    "title": "Not available for your role",
+    "body": "The {{role}} role cannot open this screen."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "heading": "There is nothing at this address",
+    "body": "The page may have moved, or the link may be wrong.",
+    "back": "Go to the start page"
+  },
+  "pages": {
+    "emptyTitle": "No content yet",
+    "regional": {
+      "description": "Farms, reports and alerts across the region.",
+      "empty": "This screen is not built yet. It will show farms by reporting status and the alerts that cover them."
+    },
+    "alerts": {
+      "description": "Provisional signals waiting for expert review.",
+      "empty": "This screen is not built yet. It will list alerts by priority with their evidence and review history."
+    },
+    "farms": {
+      "description": "Registered farms and their reports.",
+      "empty": "This screen is not built yet. It will list farms, their reporting status and their latest reports."
+    },
+    "devices": {
+      "description": "Field devices and the readings they send.",
+      "empty": "This screen is not built yet. It will show each device, when it last reported and its battery and signal."
+    },
+    "evaluation": {
+      "description": "How the three methods perform on synthetic scenarios.",
+      "empty": "This screen is not built yet. It will show measured results with their data origin."
+    },
+    "admin": {
+      "description": "Thresholds, vocabularies, sensor types, users and the audit log. Only administrators can change these."
+    }
+  },
+  "settings": {
+    "description": "Your account and how the console looks.",
+    "account": "Account",
+    "name": "Name",
+    "role": "Role",
+    "display": "Display",
+    "language": "Language",
+    "theme": "Theme",
+    "system": "System",
+    "apiStatus": "API status",
+    "apiVersion": "API version",
+    "healthError": "The API did not answer"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "Match the device"
+  },
+  "errors": {
+    "unreachable": "The API is not reachable. Check that it is running, then try again."
+  },
+  "design": {
+    "title": "Design system",
+    "description": "Every component in every state. Values in the samples are for layout only and are not data.",
+    "sections": {
+      "tokens": "Colour and type",
+      "buttons": "Buttons",
+      "forms": "Form controls",
+      "overlays": "Tabs, dialogs, toasts and tooltips",
+      "status": "Status, badges, figures and timeline",
+      "banners": "Banners",
+      "table": "Data table",
+      "states": "Empty, error and loading"
+    },
+    "typeSample": "Text size {{size}}: 3 farms within 4.2 km report reduced feeding in 48 h",
+    "monoSample": "farm-0042   12.40 mg/L   0.35",
+    "variants": "Variants",
+    "stateLabel": "States",
+    "statusShapes": "Status: circle, triangle, diamond and dashed ring, each with a label",
+    "badges": "Badges",
+    "options": {
+      "field": "Field",
+      "simulated": "Simulated",
+      "archived": "Archived (unavailable)",
+      "reducedFeeding": "Reduced feeding",
+      "mortality": "Mortality above normal",
+      "surface": "Surface swimming (unavailable)"
+    },
+    "buttons": {
+      "primary": "Save changes",
+      "secondary": "Cancel",
+      "ghost": "Details",
+      "danger": "Delete report",
+      "disabled": "Unavailable",
+      "loading": "Saving",
+      "small": "Small"
+    },
+    "forms": {
+      "text": "Farm name",
+      "hint": "As registered with the district office.",
+      "placeholder": "For example North pond 2",
+      "invalid": "Dissolved oxygen (mg/L)",
+      "error": "Enter a value between 0 and 20.",
+      "disabled": "Device id (read only)",
+      "select": "Origin of the record",
+      "combobox": "District",
+      "comboboxHint": "Type to filter, arrow keys to move, Enter to choose.",
+      "comboboxPlaceholder": "Choose a district",
+      "checkboxes": "Observed in the last 48 h"
+    },
+    "tabs": {
+      "label": "Example tabs",
+      "one": "Reports",
+      "two": "Readings",
+      "bodyOne": "Reports from the farm appear here.",
+      "bodyTwo": "Device readings appear here."
+    },
+    "overlays": {
+      "openDialog": "Open dialog",
+      "openDrawer": "Open drawer",
+      "showToast": "Show toast",
+      "hover": "Hover or focus me",
+      "tooltip": "Extra detail only. Nothing essential lives in a tooltip.",
+      "toastTitle": "Report saved",
+      "toastBody": "The report for the farm was recorded.",
+      "dialogTitle": "Record the outcome?",
+      "dialogBody": "This closes the review of the alert. The outcome cannot be changed afterwards.",
+      "confirm": "Record outcome",
+      "drawerTitle": "Alert history",
+      "drawerBody": "What happened to this alert, oldest first."
+    },
+    "tones": {
+      "neutral": "Neutral",
+      "accent": "Selected",
+      "ok": "Normal",
+      "watch": "Watch",
+      "alert": "Alert",
+      "no_report": "No report",
+      "simulated": "Simulated"
+    },
+    "stat": {
+      "farms": "Farms reporting",
+      "hint": "In the last 24 h",
+      "distance": "Cluster radius",
+      "missing": "Median hours since report",
+      "missingHint": "No reports yet. Shown as a dash, never as zero."
+    },
+    "sparkline": {
+      "label": "Sparkline: gaps are gaps, not zeros",
+      "series": "Dissolved oxygen, last 8 readings",
+      "empty": "No readings",
+      "single": "One reading"
+    },
+    "timeline": {
+      "label": "Alert timeline",
+      "opened": "Alert opened at watch level",
+      "openedDetail": "3 farms within 4.2 km report reduced feeding in 48 h.",
+      "escalated": "Level rose to alert",
+      "actor": "Model",
+      "assigned": "Assigned to a reviewer"
+    },
+    "banners": {
+      "info": "Reports are grouped by farm",
+      "body": "Each row is one report. Farms with no recent report are marked as such.",
+      "success": "Report recorded",
+      "warning": "2 farms have not reported in 72 h",
+      "danger": "The live connection was lost"
+    },
+    "table": {
+      "caption": "Sample farms",
+      "farm": "Farm",
+      "district": "District",
+      "status": "Status",
+      "hours": "Hours since report",
+      "reports": "Reports in 48 h",
+      "sampleNote": "Sample rows for layout. Press Enter on a row to see the toast."
+    },
+    "states": {
+      "emptyTitle": "No reports in this period",
+      "emptyBody": "Reports appear here as farms send them.",
+      "errorTitle": "Reports could not be loaded",
+      "errorBody": "The API did not answer. Your filters are kept."
+    }
+  },
+  "level": {
+    "watch": "Watch",
+    "alert": "Alert",
+    "quiet": "Quiet"
+  },
+  "band": {
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "unknown": "Not banded"
+  },
+  "alertStatus": {
+    "flagged": "Flagged",
+    "under_review": "Under review",
+    "sampling": "Sampling",
+    "outcome": "Outcome recorded"
+  },
+  "marker": {
+    "alert": "In an alert cluster",
+    "watch": "In a watch cluster",
+    "reporting": "Reported recently",
+    "delayed": "Report is late",
+    "no_report": "No recent report",
+    "no_data": "No reporting data"
+  },
+  "mortality": {
+    "none": "None",
+    "low": "Low",
+    "moderate": "Moderate",
+    "high": "High"
+  },
+  "feeding": {
+    "normal": "Normal",
+    "reduced": "Reduced",
+    "stopped": "Stopped",
+    "increased": "Increased"
+  },
+  "symptom": {
+    "lethargy": "Slow, resting at the surface",
+    "surface_swimming": "Swimming at the surface",
+    "erratic_swimming": "Swimming erratically",
+    "reduced_feed_intake": "Leftover feed",
+    "empty_gut": "Empty gut",
+    "discoloured_gills": "Discoloured gills",
+    "body_discolouration": "Body discolouration",
+    "white_spots": "White spots on the body",
+    "soft_shell": "Soft shell",
+    "lesions": "Lesions on body",
+    "abnormal_faeces": "Abnormal faeces",
+    "dead_animals_visible": "Dead fish or shrimp seen at the surface or shore"
+  },
+  "outcome": {
+    "confirmed": "Confirmed",
+    "unconfirmed": "Not confirmed",
+    "unresolved": "Unresolved"
+  },
+  "requestStatus": {
+    "open": "Open",
+    "fulfilled": "Fulfilled",
+    "cancelled": "Cancelled"
+  },
+  "components": {
+    "temporal_change": "Recent change in reports",
+    "spatial_concentration": "Nearby farms reporting",
+    "symptom_consistency": "Matching symptoms",
+    "environmental_context": "Water conditions",
+    "reporting_completeness": "Reporting completeness",
+    "contribution": "Adds {{value}}",
+    "contributionLogOdds": "{{value}} log-odds",
+    "detail": "Score {{score}}, weight {{weight}}",
+    "notComputable": "Not computable",
+    "notComputableHint": "There is not enough data to compute this part.",
+    "completenessNote": "Shown for context. It is not part of the risk score."
+  },
+  "quality": {
+    "title": "How many farms were heard from",
+    "heard": "{{reporting}} of {{total}} farms in the area reported recently.",
+    "noReport": "Farms with no recent report: {{count}}.",
+    "delayed": "Farms whose report is late: {{count}}.",
+    "notHealthy": "A farm with no report is unknown. It is not counted as normal.",
+    "completeness": "Reporting completeness: {{value}}"
+  },
+  "stepper": {
+    "label": "Investigation progress",
+    "flagged": "Flagged",
+    "review": "Review",
+    "sample": "Sample",
+    "outcome": "Outcome",
+    "done": "Done",
+    "current": "Current step",
+    "next": "Not reached yet"
+  },
+  "stale": {
+    "title": "Live updates paused",
+    "reconnecting": "Reconnecting. What you see may be out of date.",
+    "offline": "Offline. What you see may be out of date.",
+    "updated": "Last updated {{when}}."
+  },
+  "map": {
+    "noFarms": "No farms to show on the map."
+  },
+  "farm": {
+    "confidence": "Confidence",
+    "hoursAgo": "{{hours}} h ago",
+    "inClusters": "Part of these alerts",
+    "lastReport": "Last report",
+    "mortalityCaption": "Mortality reports",
+    "mortalityTimeline": "Mortality reports over time, {{name}}",
+    "noHistory": "No history yet",
+    "oxygenCaption": "Dissolved oxygen",
+    "oxygenTimeline": "Dissolved oxygen over time, {{name}}",
+    "reportsRecent": "Reports in the window",
+    "silentNote": "This farm has no recent report. Its condition is unknown.",
+    "timelineError": "Could not load the history",
+    "unknown": "Farm {{id}}"
+  },
+  "cluster": {
+    "back": "Back to overview",
+    "confidence": "Confidence",
+    "farmsCount": "Farms: {{count}}",
+    "interval": "Plausible range {{low}} to {{high}}",
+    "loadError": "Could not load this alert",
+    "members": "Member farms",
+    "open": "Open alert",
+    "risk": "Risk score",
+    "uncalibrated": "No range available",
+    "uncalibratedNote": "Scores order alerts. They are not calibrated probabilities.",
+    "unlabelled": "Unlabelled pattern",
+    "why": "Why it was flagged"
+  },
+  "regional": {
+    "window": "Last {{hours}} hours",
+    "windowLabel": "Time window",
+    "layersLabel": "Map layers",
+    "layers": {
+      "farms": "Farms that reported",
+      "silent": "Farms with no report",
+      "clusters": "Alert clusters"
+    },
+    "mapLabel": "Map of farms and alert clusters",
+    "panelLabel": "Details",
+    "overview": "Overview",
+    "clusterList": "Alerts in the last {{hours}} hours",
+    "clusterSummary": "{{farms}} farms in {{districts}}, risk {{risk}}",
+    "loadError": "Could not load the regional view",
+    "noClustersTitle": "No alerts in this window",
+    "noClustersBody": "No alert clusters in the last {{hours}} hours. Farms with no report are unknown, not normal.",
+    "noFarmsTitle": "No farms yet",
+    "noFarmsBody": "Farms appear here once they are registered.",
+    "stats": {
+      "clusters": "Active alerts",
+      "farms": "Farms",
+      "silent": "No recent report",
+      "silentHint": "Unknown, not normal"
+    }
+  },
+  "alerts": {
+    "columns": {
+      "age": "Age",
+      "assignee": "Assignee",
+      "confidence": "Confidence",
+      "farms": "Farms",
+      "level": "Level",
+      "origin": "Data",
+      "pattern": "Pattern",
+      "risk": "Risk",
+      "status": "Status"
+    },
+    "emptyTitle": "No alerts match",
+    "emptyBody": "Change the filters, or wait for the next evaluation.",
+    "filters": {
+      "label": "Filters",
+      "status": "Status",
+      "statusHint": "Show alerts in these states",
+      "region": "Region",
+      "regionHint": "Choose a district",
+      "anyRegion": "Any region",
+      "assignee": "Assignee",
+      "anyone": "Anyone",
+      "me": "Assigned to me",
+      "unassigned": "Unassigned",
+      "overdue": "Overdue",
+      "only": "Overdue only",
+      "reset": "Reset filters"
+    },
+    "loadError": "Could not load the review queue",
+    "orderNote": "Ordered by level, risk and age. The order is a review priority, not a diagnosis.",
+    "overdue": "Overdue",
+    "tableCaption": "Review queue",
+    "unassigned": "Unassigned",
+    "views": {
+      "label": "Saved views",
+      "choose": "Choose a view",
+      "none": "No saved views",
+      "save": "Save current filters",
+      "delete": "Delete view",
+      "dialogTitle": "Save view",
+      "dialogBody": "Save the current filters under a name.",
+      "name": "Name",
+      "saved": "Saved view {{name}}"
+    }
+  },
+  "actions": {
+    "label": "Review actions",
+    "buttons": {
+      "to_under_review": "Start review",
+      "assign": "Assign",
+      "observe": "Request observation",
+      "sample": "Record sampling",
+      "to_sampling": "Move to sampling",
+      "to_outcome": "Record outcome"
+    },
+    "transition": {
+      "under_review": {
+        "title": "Start review",
+        "effect": "This moves the alert from {{from}} to under review. It is recorded with your name.",
+        "confirm": "Start review",
+        "done": "Review started"
+      },
+      "sampling": {
+        "title": "Move to sampling",
+        "effect": "This moves the alert from {{from}} to sampling. It is recorded with your name.",
+        "confirm": "Move to sampling",
+        "done": "Moved to sampling"
+      },
+      "outcome": {
+        "title": "Record outcome",
+        "effect": "This closes the alert from {{from}} with an outcome. The evidence at this moment is saved with it.",
+        "confirm": "Record outcome",
+        "done": "Outcome recorded"
+      }
+    },
+    "assign": {
+      "title": "Assign reviewer",
+      "effect": "The reviewer is notified and the assignment is recorded.",
+      "confirm": "Assign",
+      "done": "Reviewer assigned"
+    },
+    "observe": {
+      "title": "Request an observation",
+      "effect": "The farms you choose are asked to send a new report.",
+      "confirm": "Send request",
+      "done": "Observation requested, farms: {{count}}",
+      "farms": "Farms to ask",
+      "message": "Message",
+      "messageHint": "What should the farmer look at?"
+    },
+    "sample": {
+      "title": "Record sampling",
+      "effect": "Sampling does not change the alert state. It is added to the record.",
+      "confirm": "Record sampling",
+      "done": "Sampling recorded",
+      "farm": "Farm",
+      "farmAny": "Not tied to one farm",
+      "lab": "Lab reference",
+      "labHint": "Optional",
+      "type": "Sample type",
+      "typeHint": "For example water, tissue",
+      "when": "Sampled at"
+    },
+    "assignee": "Reviewer",
+    "due": "Due",
+    "dueHint": "Optional",
+    "notes": "Notes",
+    "reason": "Reason",
+    "reasonHint": "Kept in the audit history",
+    "result": "Result"
+  },
+  "form": {
+    "chooseOne": "Choose one",
+    "chooseFarm": "Choose at least one farm",
+    "badDate": "Enter a valid date and time",
+    "future": "The time cannot be in the future",
+    "reasonShort": "Give a reason of at least 3 characters",
+    "required": "This field is required",
+    "resultRequired": "Choose a result",
+    "serverError": "The server could not complete this. Try again.",
+    "tooLong": "That is too long"
+  },
+  "evidence": {
+    "title": "Report {{id}}",
+    "loadError": "Could not load the report",
+    "reportedAt": "Reported",
+    "received": "Received",
+    "mortality": "Mortality",
+    "feeding": "Feeding",
+    "symptoms": "Symptoms",
+    "noneNamed": "None named",
+    "note": "Note",
+    "readings": "Water-quality readings",
+    "readingsError": "Could not load readings",
+    "noReadings": "No readings in this period.",
+    "readingsNote": "Readings flagged for quality problems are left out."
+  },
+  "methods": {
+    "a": {
+      "name": "Method A: farm rule",
+      "flagged": "Farms flagged: {{count}} of {{total}}, highest score {{score}}.",
+      "none": "No farm in this group crossed its own thresholds."
+    },
+    "b": {
+      "name": "Method B: nearby cases",
+      "flagged": "Farms flagged: {{count}} of {{total}}, highest score {{score}}.",
+      "none": "No farm in this group had enough nearby cases."
+    },
+    "c": {
+      "name": "Method C: cluster model",
+      "flagged": "Risk score {{score}}, level {{level}}."
+    },
+    "flagged": "Flagged",
+    "didNotFlag": "Did not flag",
+    "loadError": "Could not load the other methods",
+    "noTime": "The comparison needs an evaluation time, which this alert does not have.",
+    "note": "The scores come from different methods and are not on the same scale. A method that did not flag the group is not evidence that nothing is wrong."
+  },
+  "detail": {
+    "assignee": "Assignee",
+    "back": "Back to alerts",
+    "band": "Risk band",
+    "due": "Due",
+    "environmentNone": "No shared water-quality deviation was found across these farms.",
+    "environmentShared": "{{share}}% of the farms deviate on {{deviation}}, which may point to an environmental cause.",
+    "evidence": {
+      "caption": "Reports behind this alert",
+      "emptyBody": "This alert has no report evidence.",
+      "emptyTitle": "No evidence reports",
+      "farm": "Farm",
+      "feeding": "Feeding",
+      "mortality": "Mortality",
+      "open": "Open",
+      "symptoms": "Symptoms",
+      "view": "View report {{id}}",
+      "viewShort": "View",
+      "when": "Reported"
+    },
+    "evidenceTitle": "Evidence",
+    "loadError": "Could not load this alert",
+    "map": "Where",
+    "mapLabel": "Map of the farms in this alert",
+    "methods": "What each method said",
+    "model": "Model {{model}}",
+    "notFound": "Alert not found",
+    "notStarted": "No review has started yet.",
+    "notes": "Notes",
+    "outcome": "Outcome",
+    "progress": "Progress",
+    "requests": "Observation requests",
+    "riskHistory": "Risk over time",
+    "riskHistoryLabel": "Risk score over time",
+    "riskHistoryNote": "A gap means no score could be computed at that time.",
+    "samples": "Samples",
+    "signalGone": "Signal no longer seen",
+    "signals": "Farm signals",
+    "simulatedLabel": "simulated",
+    "subtitle": "Alert {{id}}, opened {{opened}} ({{age}})",
+    "timeline": {
+      "error": "Could not load the history",
+      "label": "Audit history",
+      "reason": "Reason: {{reason}}",
+      "system": "System",
+      "title": "History"
+    },
+    "uncertainty": "Plausible range",
+    "uncertaintyHint": "Range of the risk score",
+    "waterDeviates": "Water quality deviates from normal",
+    "waterNormal": "Water quality is in its normal range",
+    "waterUnknown": "Water quality unknown",
+    "why": "Why it was flagged",
+    "work": "Review work"
+  },
+  "chart": {
+    "noData": "No data in this period.",
+    "showData": "Show the data as a table",
+    "time": "Time",
+    "missing": "No value",
+    "flagged": "(flagged)"
+  },
+  "channel": {
+    "app": "App",
+    "sms": "SMS",
+    "phone": "Phone"
+  },
+  "deviceStatus": {
+    "pending": "Waiting for first reading",
+    "online": "Online",
+    "offline": "Offline",
+    "deactivated": "Deactivated"
+  },
+  "flag": {
+    "none": "None",
+    "out_of_range": "Out of range",
+    "spike": "Sudden jump",
+    "stuck_sensor": "Stuck value",
+    "clock_skew": "Clock off",
+    "unit_mismatch": "Wrong unit",
+    "stale": "Old reading"
+  },
+  "keys": {
+    "onceTitle": "This key is shown once",
+    "onceBody": "Copy it now and put it on the device. The server keeps only a scrambled form of it, so it cannot be shown again. If it is lost, rotate the key to get a new one.",
+    "label": "Device key",
+    "copy": "Copy key",
+    "copied": "Copied",
+    "saved": "I have saved the key",
+    "useTitle": "Send a first reading",
+    "useBody": "The device sends readings with its id ({{id}}) and this key in the X-Device-Id and X-Device-Key headers. Use the example in docs/examples/ingest_request.json and set its device_id to {{id}}."
+  },
+  "trend": {
+    "latest": "Latest {{value}} {{unit}} at {{when}}.",
+    "recent": "In the last 6 hours it ranged from {{low}} to {{high}}.",
+    "baseline": "This farm's own earlier range is {{low}} to {{high}} (median {{median}}, from {{n}} readings).",
+    "noBaseline": "There is not enough earlier data yet to show this farm's own range.",
+    "outside": "The latest recent value is outside that range.",
+    "inside": "The latest recent value is inside that range.",
+    "flagged_one": "1 reading was flagged by the quality checks and is marked.",
+    "flagged_other": "{{count}} readings were flagged by the quality checks and are marked.",
+    "none": "No readings in this period.",
+    "noReadings": "No device readings from this farm in the last 7 days.",
+    "bandLabel": "This farm's own earlier range",
+    "spanLabel": "Recent window, last 6 hours",
+    "loadError": "Could not load {{sensor}}",
+    "error": "Could not load the trends"
+  },
+  "farms": {
+    "columns": {
+      "name": "Farm",
+      "district": "District",
+      "species": "Species",
+      "reporting": "Reporting",
+      "lastReport": "Last report",
+      "origin": "Data"
+    },
+    "ago": "{{age}} ago",
+    "neverReported": "No report yet",
+    "tableCaption": "Farms",
+    "loadError": "Could not load farms",
+    "emptyTitle": "No farms",
+    "emptyBody": "Farms appear here once they are registered.",
+    "emptyFarmerBody": "No farm is registered to your account. Ask your administrator.",
+    "farmerDescription": "Your farm and when it last reported.",
+    "newReport": "Send a report",
+    "noReportNote": "A farm with no recent report is shown as unknown. It is not counted as normal."
+  },
+  "farmDetail": {
+    "back": "Back to farms",
+    "subtitle": "{{district}}, {{species}}",
+    "inactive": "Inactive",
+    "reporting": "Reporting",
+    "lastReport": "Last report",
+    "reportCount": "Reports on record",
+    "deviceCount": "Devices",
+    "unknownNote": "Unknown, not normal",
+    "loadError": "Could not load this farm",
+    "notFound": "Farm not found",
+    "trends": "Trends against this farm's own baseline",
+    "range": "Time range",
+    "rangeOption": "Last {{hours}} hours",
+    "baselineNote": "The shaded band is the range of this farm's own earlier readings, worked out here the way the analysis pipeline does it: the median plus or minus two robust spreads. Flagged readings are never used for it.",
+    "severityTitle": "Report severity over time",
+    "severityNone": "No reports yet.",
+    "severitySummary": "{{count}} reports on record. The highest mortality level was {{worst}}, on {{when}}.",
+    "severityScale": "Mortality: 0 none, 1 low, 2 moderate, 3 high. Feeding: 0 normal or more, 1 reduced, 2 stopped.",
+    "mortalitySeries": "Mortality",
+    "feedingSeries": "Feeding",
+    "levelAxis": "Level",
+    "reportHistory": "Report history",
+    "reportsCaption": "Reports from this farm, newest first",
+    "reports": {
+      "when": "Reported",
+      "mortality": "Mortality",
+      "feeding": "Feeding",
+      "symptoms": "Symptoms",
+      "channel": "Sent by",
+      "origin": "Data",
+      "loadError": "Could not load reports",
+      "emptyTitle": "No reports yet",
+      "emptyBody": "Reports from this farm appear here."
+    },
+    "devices": "Devices and latest readings",
+    "latestOnly": "Latest readings",
+    "noDevices": "No device is bound to this farm.",
+    "latest": {
+      "caption": "Latest reading per sensor",
+      "device": "Device",
+      "sensor": "Sensor",
+      "value": "Value",
+      "measured": "Measured",
+      "quality": "Quality",
+      "loadError": "Could not load readings",
+      "emptyTitle": "No recent readings",
+      "emptyBody": "No device reading from this farm in the last 48 hours.",
+      "note": "A flagged reading failed a quality check. It is shown and marked, and it is not used for baselines or alerts."
+    }
+  },
+  "farmerDashboard": {
+    "title": "My farm dashboard",
+    "description": "Your reports, water readings and early signals related to your farm.",
+    "newReport": "Send a report",
+    "signalTitle": "An early signal may involve your farm",
+    "signalNotice": "This provisional signal is for review only. It is not a diagnosis.",
+    "loadError": "Could not load your farm information",
+    "noFarmTitle": "No farm is linked to your account",
+    "noFarmBody": "Ask an administrator to link your farm.",
+    "mapTitle": "Your farm map",
+    "mapHint": "Only farms linked to your account are shown on this map.",
+    "mapLabel": "Map of your farms and their status",
+    "farmsTitle": "Water quality and reports",
+    "readingsTitle": "Latest sensor readings",
+    "readingsError": "Could not load sensor readings",
+    "noReadings": "No sensor readings have arrived yet.",
+    "checkReading": "Check reading",
+    "lastReport": "Last report: {{when}} · mortality: {{mortality}} · feeding: {{feeding}}",
+    "noReport": "No report has been sent yet.",
+    "details": "Farm details",
+    "signalsTitle": "Early cluster signals",
+    "noSignals": "There are no active cluster signals involving your farm. Missing information does not mean conditions are normal.",
+    "clusterSignal": "Unusual changes reported across farms",
+    "environmentalPattern": "Unusual reports alongside shared water-quality changes",
+    "clusterFarmCount": "Your farms: {{own}} · farms in cluster: {{total}}",
+    "signalRisk": "Signal {{score}} · confidence {{confidence}} · evaluated {{when}}",
+    "signalEvidence": "Mortality: {{mortality}} · feeding: {{feeding}} · signs: {{symptoms}} · water-quality signals: {{environment}}",
+    "provisionalNote": "Signals use reports and sensor readings. They are not disease diagnoses."
+  },
+  "devices": {
+    "columns": {
+      "device": "Device",
+      "farm": "Farm",
+      "status": "Status",
+      "lastSeen": "Last seen",
+      "battery": "Battery",
+      "signal": "Signal",
+      "firmware": "Firmware",
+      "origin": "Data"
+    },
+    "tableCaption": "Device fleet",
+    "loadError": "Could not load devices",
+    "emptyTitle": "No devices",
+    "emptyBody": "Registered devices appear here. An administrator can register one.",
+    "filterStatus": "Status",
+    "allStatuses": "All statuses",
+    "notBound": "Not bound to a farm",
+    "waiting": "Waiting for first reading",
+    "seen": "Last seen {{when}}",
+    "low": "Low",
+    "weak": "Weak",
+    "statusNow": "Device status now",
+    "waitingHint": "The board has not sent a reading yet. This changes to online by itself once its first reading arrives.",
+    "firstSeenHint": "The first reading has arrived.",
+    "provision": {
+      "open": "Register device",
+      "openDevice": "Open device",
+      "title": "Register a device",
+      "effect": "This creates the device and a secret key. The key is shown once, on the next screen.",
+      "confirm": "Register and show key",
+      "doneTitle": "Device registered",
+      "doneBody": "Copy the key before you close this window.",
+      "uid": "Device id",
+      "uidHint": "3 to 64 letters, numbers, dots, dashes or underscores. The board sends this id with every upload.",
+      "name": "Name",
+      "farm": "Farm",
+      "farmHint": "You can bind it later.",
+      "noFarm": "Not bound yet",
+      "interval": "Upload interval, seconds",
+      "intervalHint": "Between 60 and 3600. A device is marked offline after missing three.",
+      "origin": "Data origin",
+      "originHint": "Choose simulated for test boards and the simulator."
+    },
+    "errors": {
+      "uid": "Use 3 to 64 letters, numbers, dots, dashes or underscores, starting with a letter or number",
+      "interval": "Enter a whole number of seconds from 60 to 3600"
+    }
+  },
+  "deviceDetail": {
+    "back": "Back to devices",
+    "loadError": "Could not load this device",
+    "notFound": "Device not found",
+    "actions": "Device actions",
+    "farm": "Farm",
+    "interval": "Upload interval",
+    "uptime": "Uptime",
+    "clock": "Clock offset",
+    "bind": "Bind to farm",
+    "rebind": "Move to another farm",
+    "bindTitle": "Bind to a farm",
+    "bindEffect": "Readings from {{device}} will count for the farm you choose from now on. This is recorded in the audit log.",
+    "bindConfirm": "Bind device",
+    "bound": "Device bound",
+    "rotate": "Rotate key",
+    "rotateTitle": "Rotate the key",
+    "rotateEffect": "{{device}} stops being accepted with its old key straight away. Put the new key on the board before it uploads again.",
+    "rotateConfirm": "Rotate key",
+    "rotatedTitle": "New key",
+    "rotatedBody": "The old key no longer works.",
+    "deactivate": "Deactivate",
+    "deactivateTitle": "Deactivate this device",
+    "deactivateEffect": "{{device}} will be refused from now on and cannot be switched back on here. Its past readings stay.",
+    "deactivateConfirm": "Deactivate device",
+    "deactivated": "Device deactivated",
+    "waitingTitle": "Waiting for first reading",
+    "waitingBody": "This board is registered but has not sent anything yet. When its first reading arrives the status changes to online. If it has been a while, check the key on the board, or rotate it.",
+    "deactivatedTitle": "Deactivated",
+    "deactivatedBody": "This device is refused and sends no data.",
+    "readings": "Readings",
+    "noReadingsYet": "No readings yet.",
+    "flaggedTitle": "Flagged readings",
+    "flaggedCaption": "Flagged readings from this device",
+    "flaggedNote": "Readings that failed a quality check. They are kept and shown here, and left out of baselines and alerts.",
+    "flagged": {
+      "when": "Measured",
+      "sensor": "Sensor",
+      "value": "Value",
+      "flags": "Flags",
+      "loadError": "Could not load flagged readings",
+      "emptyTitle": "No flagged readings",
+      "emptyBody": "No reading from this device failed a quality check in this period."
+    }
+  },
+  "report": {
+    "title": "Send a report",
+    "description": "Tell us how your farm is today. It takes about a minute.",
+    "farm": "Which farm",
+    "species": "Species",
+    "speciesHint": "Filled in from your farm. Change it if this report is about another species.",
+    "speciesPlaceholder": "Choose a species",
+    "mortality": "How many animals have died?",
+    "mortalityHint": "Compared with a normal day.",
+    "mortalityOptions": {
+      "none": "No dead animals",
+      "low": "A few dead animals",
+      "moderate": "Many dead animals",
+      "high": "A very large number dead"
+    },
+    "count": "Number dead, if you counted",
+    "countHint": "Optional. Whole numbers only.",
+    "feeding": "How are the animals eating?",
+    "feedingOptions": {
+      "normal": "Eating as usual",
+      "reduced": "Eating less than usual",
+      "stopped": "Not eating",
+      "increased": "Eating more than usual"
+    },
+    "symptoms": "What do you see?",
+    "symptomsHint": "Choose everything that applies. Choose nothing if you see none of these.",
+    "notes": "Anything else",
+    "notesHint": "Optional. For example when it started or what changed.",
+    "photo": "Add a photo",
+    "photoHint": "Optional. Choose a photo from your phone. Maximum size 10 MB.",
+    "photoLink": "Photo link (optional)",
+    "photoLinkHint": "If you already have a public photo link, you can add it here.",
+    "voice": "Voice note",
+    "voiceHint": "Record a short voice note in Telugu.",
+    "record": "Start recording",
+    "stopRecording": "Stop recording",
+    "recording": "Recording",
+    "removeMedia": "Remove",
+    "recordingUnavailable": "Microphone access is unavailable or was not allowed.",
+    "mediaOffline": "Connect to the internet to send a photo or voice note.",
+    "mediaTooLarge": "The photo or voice note must be smaller than 10 MB.",
+    "mediaUploadError": "The report was saved, but its media did not finish uploading. Try again.",
+    "draftNote": "What you type is kept on this phone until you send it.",
+    "submit": "Send report",
+    "saveOffline": "Save on this phone",
+    "offlineTitle": "You are offline",
+    "offlineBody": "You can still fill this in. It will be saved on this phone and sent when the connection returns.",
+    "waitingTitle_one": "{{count}} report waiting to be sent",
+    "waitingTitle_other": "{{count}} reports waiting to be sent",
+    "waitingItem": "Report from {{when}}.",
+    "refused": "The server did not accept it: {{reason}}",
+    "discard": "Remove",
+    "requestTitle": "A reviewer asked for a new look",
+    "loadError": "Could not load the form",
+    "noFarmTitle": "No farm on your account",
+    "noFarmBody": "No farm is registered to your account yet. Ask your administrator.",
+    "notAccepted": "The report was not accepted",
+    "serverError": "The report could not be sent. Try again.",
+    "sentTitle": "Report sent",
+    "sentBody": "Your report for {{farm}} was sent at {{when}}. Reviewers can see it now.",
+    "queuedTitle": "Saved on this phone",
+    "queuedBody": "There is no connection. Your report for {{farm}} is saved here and will be sent when the connection returns.",
+    "another": "Send another report",
+    "viewHistory": "See my farm",
+    "errors": {
+      "farm": "Choose a farm",
+      "mortality": "Choose one",
+      "feeding": "Choose one",
+      "count": "Enter a whole number, or leave it empty",
+      "countHigh": "That number is too large",
+      "notesLong": "That is too long",
+      "photo": "Enter a web address that starts with http:// or https://"
+    }
+  },
+  "evaluation": {
+    "simBannerTitle": "SIMULATED",
+    "simBannerBody": "Every number on this screen comes from synthetic scenarios with known answers. None of it comes from farms, and none of it is field performance.",
+    "simulated": "SIMULATED",
+    "loadError": "Could not load evaluation runs",
+    "emptyTitle": "No evaluation runs yet",
+    "emptyBody": "Run the evaluation on the server, then reload this screen.",
+    "runLabel": "Run",
+    "runOption": "Run {{id}}, {{when}}",
+    "runError": "Could not load this run",
+    "kindLabel": "Scenario",
+    "kind": {
+      "all": "All scenarios",
+      "outbreak": "Outbreak",
+      "env_stress": "Environmental stress",
+      "isolated": "Isolated single-farm problem",
+      "quiet": "Quiet, noisy baseline"
+    },
+    "r2": {
+      "title": "R2 target results",
+      "note": "Held-out synthetic test results for the selected cluster method. Target status uses the point estimate; intervals show uncertainty.",
+      "detection": "Detection rate",
+      "detectionTarget": "Target: at least 85%",
+      "falseAlarm": "False-alarm rate",
+      "falseAlarmTarget": "Target: at most 10% of no-event scenarios",
+      "delay": "Detection delay",
+      "delayTarget": "Median delay among detected events",
+      "pass": "Target met",
+      "fail": "Target not met",
+      "notMeasured": "Not measured",
+      "measured": "Measured"
+    },
+    "tableTitle": "Methods A, B and C on held-out test scenarios",
+    "tableNote": "{{label}} {{scenarios}} test scenarios the methods were not tuned on. Each value is shown with its 95% interval.",
+    "method": "Method",
+    "methods": {
+      "A": "A: farm rule",
+      "B": "B: nearby cases",
+      "C": "C: cluster model",
+      "C_high": "C: alert level only"
+    },
+    "metric": {
+      "sensitivity": "Sensitivity",
+      "false_alarm_scenario_rate": "False-alarm rate (no-event scenarios)",
+      "false_alerts_per_period": "False alerts per 72 h",
+      "detection_delay_median_hours": "Detection delay, median",
+      "alert_to_investigation_median_hours": "Alert to investigation, median (simulated reviewer)",
+      "brier_score": "Brier score",
+      "sensitivity_outbreak": "Sensitivity, outbreak",
+      "false_alerts_per_period_outbreak": "False alerts per 72 h, outbreak",
+      "sensitivity_env_stress": "Sensitivity, environmental stress",
+      "false_alerts_per_period_env_stress": "False alerts per 72 h, environmental stress",
+      "false_alerts_per_period_isolated": "False alerts per 72 h, isolated problem",
+      "false_alerts_per_period_quiet": "False alerts per 72 h, quiet baseline"
+    },
+    "interval": "95% interval {{range}}",
+    "noInterval": "No interval",
+    "intervalNote": "Intervals come from resampling whole scenario runs. Where two intervals overlap, the methods are not clearly different. Detection delay is only for events that were detected, so read it with sensitivity. Brier score: lower is better.",
+    "isolatedNote": "An isolated single-farm problem is not a multi-farm event, so any alert on it counts as a false alert for this regional purpose. Method A is a farm-level rule and does flag that farm.",
+    "compareTitle": "Where method C is, and is not, clearly better",
+    "compareNote": "Better and worse mean the intervals do not overlap. Similar means they do, so no difference can be claimed.",
+    "verdict": "{{metric}}: {{result}}.",
+    "verdicts": {
+      "better": "C is clearly better than {{against}}",
+      "worse": "C is clearly worse than {{against}}",
+      "similar": "C is not clearly different from {{against}}",
+      "unknown": "C cannot be compared with {{against}}"
+    },
+    "modelChoice": "Which version of C is used: {{reason}}.",
+    "model": {
+      "hand_weighted": "Hand-weighted",
+      "logistic": "Logistic"
+    },
+    "robustTitle": "Robustness to missing data",
+    "sweepMetric": "Measure",
+    "sweepError": "Could not load the missing-data results",
+    "robustChart": "{{metric}} as more reports and readings go missing",
+    "missingAxis": "Data removed",
+    "robust": {
+      "lead": "{{metric}} with none and with the most data removed.",
+      "part": "{{method}} went from {{from}} to {{to}}.",
+      "partNone": "{{method}} has no value."
+    },
+    "scenariosTitle": "Test scenarios",
+    "scenariosCaption": "Scenarios in this run",
+    "scenariosNote": "The synthetic scenarios behind these numbers, with their stored ground truth. Choose a scenario above to filter.",
+    "scenarios": {
+      "kind": "Kind",
+      "campaign": "Campaign",
+      "index": "Run",
+      "seed": "Seed",
+      "events": "Labelled events",
+      "loadError": "Could not load scenarios",
+      "emptyTitle": "No scenarios of this kind"
+    },
+    "historyTitle": "Run history",
+    "historyCaption": "Evaluation runs",
+    "historyNote": "Choose a run to see its results. Older runs are kept.",
+    "runs": {
+      "id": "Run",
+      "created": "Created",
+      "seeds": "Seeds",
+      "scenarios": "Scenarios",
+      "model": "C version",
+      "duration": "Took",
+      "origin": "Data"
+    }
+  },
+  "admin": {
+    "tabsLabel": "Administration sections",
+    "tabs": {
+      "thresholds": "Thresholds",
+      "symptoms": "Symptoms",
+      "sensors": "Sensor types",
+      "users": "Users",
+      "audit": "Audit log"
+    },
+    "edit": "Edit",
+    "save": "Save",
+    "saved": "Saved",
+    "loadError": "Could not load this list",
+    "keyHint": "Lower case letters, numbers and underscores, starting with a letter. It cannot be changed later.",
+    "errors": {
+      "key": "Use 2 to 40 lower case letters, numbers or underscores, starting with a letter",
+      "number": "Enter a number",
+      "rate": "Enter a number above zero, or leave it empty",
+      "order": "The maximum must be above the minimum",
+      "email": "Enter a valid email address",
+      "password": "Use at least 10 characters"
+    },
+    "thresholds": {
+      "limitsTitle": "Data-quality limits per sensor",
+      "limitsCaption": "Sensor limits",
+      "limitsNote": "A reading outside the plausible range, or changing faster than the rate limit, is flagged. Flagged readings are kept and marked, and are left out of baselines and alerts. Changes apply to new readings.",
+      "editTitle": "Edit limits for {{name}}",
+      "editEffect": "New readings are checked against these limits from now on. This is recorded in the audit log.",
+      "noLimit": "No limit",
+      "envTitle": "Alert and pipeline thresholds",
+      "envNote": "These are set with environment variables when the API starts, and the API has no endpoint that returns their values, so this screen can only name them. Change them in the deployment settings and restart. docs/RISK_MODEL.md and docs/PIPELINE.md describe each one."
+    },
+    "symptoms": {
+      "note": "The words farmers choose from when they report. Entries are hidden, not deleted, so old reports keep their wording.",
+      "key": "Key",
+      "label": "Label",
+      "labelHint": "What farmers see.",
+      "description": "Description",
+      "visibility": "Shown to farmers",
+      "visibilityHint": "Hidden entries stay on old reports but no longer appear on the form.",
+      "active": "Shown",
+      "hidden": "Hidden",
+      "addTitle": "Add a symptom",
+      "addEffect": "It appears on the report form straight away.",
+      "addConfirm": "Add symptom",
+      "added": "Symptom added",
+      "editTitle": "Edit {{name}}",
+      "editEffect": "The key cannot be changed.",
+      "emptyTitle": "No symptoms"
+    },
+    "sensors": {
+      "note": "Sensors a device may report. A new sensor type needs no software change, but it must exist before a device uses it.",
+      "key": "Key",
+      "label": "Label",
+      "unit": "Unit",
+      "unitHint": "Changing the unit does not convert past readings.",
+      "min": "Plausible minimum",
+      "max": "Plausible maximum",
+      "rate": "Largest change per minute",
+      "rateHint": "Optional. A faster change is flagged as a spike.",
+      "addTitle": "Add a sensor type",
+      "addEffect": "Devices can send this sensor from now on.",
+      "addConfirm": "Add sensor type",
+      "added": "Sensor type added",
+      "editTitle": "Edit {{name}}",
+      "editEffect": "The key cannot be changed. Limits are edited under Thresholds.",
+      "emptyTitle": "No sensor types"
+    },
+    "users": {
+      "note": "People who can sign in. Accounts are switched off, not deleted, so the audit log keeps its names.",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "access": "Access",
+      "active": "Active",
+      "inactive": "Switched off",
+      "origin": "Data origin",
+      "originHint": "Mark test accounts as simulated.",
+      "created": "Created",
+      "password": "Password",
+      "passwordHint": "At least 10 characters. Share it through a safe channel.",
+      "newPassword": "New password",
+      "newPasswordHint": "Leave empty to keep the current one.",
+      "selfNote": "You cannot change your own role or switch yourself off.",
+      "addTitle": "Add a user",
+      "addEffect": "They can sign in straight away. This is recorded in the audit log.",
+      "addConfirm": "Add user",
+      "added": "User added",
+      "editTitle": "Edit {{name}}",
+      "editEffect": "Changes apply the next time they sign in. This is recorded in the audit log.",
+      "emptyTitle": "No users"
+    },
+    "audit": {
+      "filters": "Audit log filters",
+      "entity": "Record type",
+      "entityHint": "For example alert or device",
+      "action": "Action",
+      "actionHint": "For example device.register",
+      "actor": "Who",
+      "anyone": "Anyone",
+      "apply": "Apply filters",
+      "system": "System",
+      "columns": {
+        "when": "When",
+        "actor": "Who",
+        "action": "Action",
+        "entity": "Record",
+        "detail": "Detail"
+      },
+      "showDetail": "Show detail",
+      "page": "Page {{page}} of {{pages}}, {{total}} entries",
+      "loadError": "Could not load the audit log",
+      "emptyTitle": "No entries",
+      "emptyBody": "Nothing matches these filters."
+    }
+  }
+}
